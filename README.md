@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Meghana Balla 👋
 
-<!--
-**meghana-balla/meghana-balla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Researcher specializing in malware analysis, reverse engineering, detection engineering, and AI security.
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔬 Interested in malware research and reverse engineering
+- 🛡️ Building open-source cybersecurity tools
+- 🐍 Python developer focused on security automation
+- 🤖 Exploring AI security and LLM security
+- 📍 Surrey, BC, Canada
+
+## 🚀 Current Projects
+
+- Malware Analysis Toolkit *(coming soon)*
+- PE Explorer *(coming soon)*
+- YARA Rules Repository *(coming soon)*
+- Threat Hunting Toolkit *(coming soon)*
+- AI Security Lab *(coming soon)*
+
+## 🛠️ Skills
+
+- Malware Analysis
+- Reverse Engineering
+- Detection Engineering
+- Python
+- YARA
+- Windows Internals
+- Android Malware Analysis
+- Threat Research
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/meghana-balla/
